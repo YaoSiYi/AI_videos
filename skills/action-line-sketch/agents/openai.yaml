@@ -1,0 +1,6 @@
+interface:
+  display_name: "动作线稿拆解"
+  short_description: "动作线稿拆解图与红蓝箭头导向"
+  default_prompt: "Use $action-line-sketch 把这些 movement keyframes 转成黑白 action sheet，并添加 red/blue direction arrows."
+policy:
+  allow_implicit_invocation: true
