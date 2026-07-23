@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI短片总控编排"
+  short_description: "检查项目材料，安排下一步 Agent 协同顺序。"
+  default_prompt: "Use $ai-short-orchestrator to inspect my AI short film pipeline and tell me which agent to run next."

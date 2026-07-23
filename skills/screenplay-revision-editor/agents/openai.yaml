@@ -1,0 +1,3 @@
+display_name: 剧本审校改稿
+short_description: 审校短剧逻辑、人物、台词、节奏并给出可执行改稿。
+default_prompt: 请审校这版短剧剧本，指出逻辑、人物、台词和节奏问题，并给出可执行改写。

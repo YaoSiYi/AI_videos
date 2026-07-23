@@ -1,0 +1,6 @@
+interface:
+  display_name: "豫剧风格导演"
+  short_description: "豫剧唱腔身段服化道与AI短片提示词"
+  default_prompt: "Use $yuju-opera-style 把这个短片场景转成豫剧风格，包括唱腔、身段、配乐、服装和镜头提示词。"
+policy:
+  allow_implicit_invocation: true

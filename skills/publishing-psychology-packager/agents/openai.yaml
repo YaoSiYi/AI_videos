@@ -1,0 +1,4 @@
+interface:
+  display_name: "发布包装心理分析"
+  short_description: "用观众心理设计标题、封面、话题和互动包装。"
+  default_prompt: "Use $publishing-psychology-packager to turn this short video script into a Douyin release package with titles, cover copy, hashtags, pinned comments, and A/B variants."

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-short-agent"
+version = "0.1.0"
+description = "AI 短片场景导演包命令行 agent。"
+requires-python = ">=3.11"
+dependencies = [
+  "openai-agents>=0.5.0",
+]
+
+[project.optional-dependencies]
+validate = [
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+]
+
+[project.scripts]
+ai-short-agent = "ai_short_agent.cli:main"
+ai-screenplay-agent = "ai_short_agent.screenplay_cli:main"
+ai-revision-agent = "ai_short_agent.revision_cli:main"
+ai-audio-agent = "ai_short_agent.audio_cli:main"
+ai-color-style-agent = "ai_short_agent.color_style_cli:main"
+ai-consistency-agent = "ai_short_agent.consistency_cli:main"
+ai-editing-agent = "ai_short_agent.editing_cli:main"
+ai-fishing-agent = "ai_short_agent.fishing_cli:main"
+ai-hotspot-agent = "ai_short_agent.hotspot_cli:main"
+ai-orchestrator-agent = "ai_short_agent.orchestrator_cli:main"
+ai-publishing-agent = "ai_short_agent.publishing_cli:main"
+ai-retention-agent = "ai_short_agent.retention_cli:main"
+ai-storyboard-agent = "ai_short_agent.storyboard_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ai_short_agent*"]

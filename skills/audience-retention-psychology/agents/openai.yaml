@@ -1,0 +1,6 @@
+interface:
+  display_name: "观众留存心理"
+  short_description: "观众预期心理、掉点诊断与A/B钩子"
+  default_prompt: "Use $audience-retention-psychology 分析这个剧本的观众预期、3秒Hook、掉点风险和A/B开头方案。"
+policy:
+  allow_implicit_invocation: true

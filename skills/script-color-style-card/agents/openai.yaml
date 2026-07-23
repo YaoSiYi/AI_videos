@@ -1,0 +1,4 @@
+interface:
+  display_name: "剧本专属色卡"
+  short_description: "从剧本提炼专属色卡、整体色调和美术风格。"
+  default_prompt: "Use $script-color-style-card to create a script-specific cinematic color palette and art direction guide."

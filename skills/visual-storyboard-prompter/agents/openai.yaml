@@ -1,0 +1,3 @@
+display_name: 分镜视觉提示词
+short_description: 把剧本和导演包拆成分镜表、AI视频提示词和一致性约束。
+default_prompt: 请把这段剧本和导演包拆成可用于AI视频生成的分镜视觉提示词包。

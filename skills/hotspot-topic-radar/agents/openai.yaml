@@ -1,0 +1,4 @@
+interface:
+  display_name: "热点选题雷达"
+  short_description: "用自媒体运营视角筛选热点、拆解爆款逻辑。"
+  default_prompt: "Use $hotspot-topic-radar to analyze these hot topics and turn them into a short-drama topic pool."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "抖音算法雷达"
+  short_description: "推荐信号、搜索流量与平台适配诊断"
+  default_prompt: "Use $douyin-algorithm-radar 分析这个短剧选题或剧本对抖音推荐、搜索、完播和互动信号的适配。"
+policy:
+  allow_implicit_invocation: true

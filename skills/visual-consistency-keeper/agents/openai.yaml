@@ -1,0 +1,3 @@
+display_name: 角色场景一致性
+short_description: 建立角色、场景、服装、道具一致性档案并检查镜头漂移。
+default_prompt: 请检查这段AI短片分镜的角色和场景一致性，输出统一提示词和返修提示词。

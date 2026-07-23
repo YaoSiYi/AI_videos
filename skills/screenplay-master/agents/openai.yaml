@@ -1,0 +1,6 @@
+interface:
+  display_name: "中文短剧剧本生成器"
+  short_description: "中文微短剧人设大纲单集剧本与质量检查"
+  default_prompt: "Use $screenplay-master 根据这个创意生成中文微短剧剧本方案，包括人设、大纲、钩子、分集或单集剧本。"
+policy:
+  allow_implicit_invocation: true
